@@ -1,0 +1,36 @@
+# Dependencies for Personalized_News_RAG notebook
+# Recommended runtime: Google Colab with a CUDA-enabled GPU.
+
+datasets
+torch
+transformers
+accelerate
+bitsandbytes>=0.46.1
+
+langchain
+langchain-core
+langchain-huggingface
+langchain-community
+langchain-text-splitters
+langchain-classic
+
+openai
+tiktoken
+sentence-transformers
+faiss-cpu
+rank-bm25
+tavily-python
+
+numpy
+pandas
+psutil
+rouge-score
+nltk
+bert-score
+matplotlib
+seaborn
+
+# Note:
+# google.colab, google.colab.userdata, and google.colab.drive are provided
+# by Google Colab and are not installed through this requirements file.
+# For local/Jupyter use, remove or replace the Google Colab-specific code.
